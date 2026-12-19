@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/retro-hero.svg" width="100%" alt="Ankit Raj retro pixel-art developer desk"/>
+<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/retro-room.gif" width="100%" alt="Ankit Raj retro pixel-art developer desk"/>
 
 # <code>ANKIT RAJ</code> // DEVELOPER PROFILE
 
