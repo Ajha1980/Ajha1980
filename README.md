@@ -90,7 +90,7 @@ A multi-version attendance tracker and bunk-budget calculator that helps student
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=071522&title_color=35D9F5&text_color=E6EDF3)
 
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Ajha1980&bg_color=071522&color=35D9F5&line=087cff&point=E6EDF3&area=true&hide_border=true)
+[![Contribution graph](https://ghchart.rshah.org/35D9F5/Ajha1980)](https://github.com/Ajha1980)
 
 </div>
 
