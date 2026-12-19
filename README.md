@@ -96,9 +96,13 @@ A multi-version attendance tracker and bunk-budget calculator that helps student
 
 ## `06 / CONNECT`
 
-- GitHub: [@Ajha1980](https://github.com/Ajha1980)
-- Featured build: [BUNKED live](https://bunked-arp21.vercel.app)
+<div align="center">
 
+[![GitHub](https://img.shields.io/badge/GitHub-Ajha1980-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajha1980)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankit_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitraj1980/)
+[![BUNKED](https://img.shields.io/badge/BUNKED-Live_Demo-087cff?style=for-the-badge&logo=vercel&logoColor=white)](https://bunked-arp21.vercel.app)
+
+</div>
 ---
 
 <div align="center">
