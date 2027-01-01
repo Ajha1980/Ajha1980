@@ -108,14 +108,14 @@ def build_svg(languages, commits, weather_text, weather_icon):
 <!-- Plant: leaves sway independently -->
 <rect x="100" y="445" width="75" height="58" fill="#a45e36"/><rect x="134" y="386" width="9" height="67" fill="#258c49"/>
 <g fill="#31a64f" stroke="#1a6b3b" stroke-width="2">
-<g transform="translate(138 410)"><animateTransform attributeName="transform" type="rotate" values="-9 0 0;9 0 0;-9 0 0" dur="4s" repeatCount="indefinite"/><path d="M0 0h-55v-15h55zM-38 -15v-13h-18v13z"/></g>
-<g transform="translate(140 396)"><animateTransform attributeName="transform" type="rotate" values="8 0 0;-8 0 0;8 0 0" dur="3.5s" repeatCount="indefinite"/><path d="M0 0h60v-15h-60zM40 -15v-13h20v13z"/></g>
+<g transform="translate(138 410)"><animateTransform attributeName="transform" type="rotate" additive="sum" values="-9 0 0;9 0 0;-9 0 0" dur="4s" repeatCount="indefinite"/><path d="M0 0h-55v-15h55zM-38 -15v-13h-18v13z"/></g>
+<g transform="translate(140 396)"><animateTransform attributeName="transform" type="rotate" additive="sum" values="8 0 0;-8 0 0;8 0 0" dur="3.5s" repeatCount="indefinite"/><path d="M0 0h60v-15h-60zM40 -15v-13h20v13z"/></g>
 <path d="M138 420h-38v-13h38zM140 431h46v-13h-46z"/>
 </g>
 <!-- Cat: sleeping most of the loop, wakes, blinks, stretches and settles -->
 <g transform="translate(760 432)">
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 -5;0 0;0 0" keyTimes="0;0.35;0.55;0.75;1" dur="8s" repeatCount="indefinite"/>
-<path d="M0 35h115v-12h-12v-12h-22v12H32v-12H17v12H0z" fill="#e8a24d"/><path d="M20 28h78v22H20z" fill="#e8a24d"/><path d="M31 17l3-17 16 14M80 14l15-13 7 20" fill="#e8a24d"/><path d="M43 33h5M61 33h5" stroke="#38251f" stroke-width="4"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.35;0.5;0.7;1" dur="8s" repeatCount="indefinite"/></path><path d="M50 37h8" stroke="#38251f" stroke-width="3"/>
+<path d="M0 35h115v-12h-12v-12h-22v12H32v-12H17v12H0z" fill="#e8a24d"/><path d="M20 28h78v22H20z" fill="#e8a24d"/><path d="M31 17l3-17 16 14M80 14l15-13 7 20" fill="#e8a24d"/><path d="M43 33h5M61 33h5" stroke="#38251f" stroke-width="4"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.35;0.5;0.7;1" dur="8s" repeatCount="indefinite"/></path><path d="M50 37h8" stroke="#38251f" stroke-width="3"/><path d="M100 35h28v6h-28z" fill="#e8a24d"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35;0.5;0.7;1" dur="8s" repeatCount="indefinite"/></path>
 </g>
 <text x="92" y="-8" fill="#e5e8ee" font-family="monospace" font-size="18"><animate attributeName="opacity" values="1;1;0;0;1" dur="8s" repeatCount="indefinite"/>Z</text>
 <text x="108" y="-24" fill="#c2ccdc" font-family="monospace" font-size="13"><animate attributeName="opacity" values="1;1;0;0;1" dur="8s" repeatCount="indefinite"/>z</text>
