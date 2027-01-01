@@ -12,6 +12,8 @@
 </div>
 
 > The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+>
+> The room is custom-built and self-hosted in this repository. A scheduled GitHub Action refreshes the commit log, language shelf and Delhi weather daily.
 
 ## ABOUT
 
