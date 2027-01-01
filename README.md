@@ -32,23 +32,34 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <strong>GITHUB STATS</strong><br/>
-      <img src="https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0&icon_color=65d477" width="100%" alt="GitHub statistics" />
+      <strong>FOLLOWERS</strong><br/>
+      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAjha1980&query=%24.followers&label=FOLLOWERS&color=65d477&style=flat-square" alt="GitHub followers" />
     </td>
     <td align="center" width="25%">
-      <strong>LANGUAGES</strong><br/>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0" width="100%" alt="Most used languages" />
+      <strong>REPOSITORIES</strong><br/>
+      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAjha1980&query=%24.public_repos&label=PUBLIC%20REPOS&color=65d477&style=flat-square" alt="Public repositories" />
     </td>
     <td align="center" width="25%">
-      <strong>STREAK</strong><br/>
-      <img src="https://streak-stats.demolab.com?user=Ajha1980&hide_border=true&background=161b27&ring=65d477&fire=ffb454&currStreakLabel=65d477&sideLabels=e7eaf0&dates=9aa3b2" width="100%" alt="GitHub contribution streak" />
+      <strong>BUNKED STARS</strong><br/>
+      <img src="https://img.shields.io/github/stars/Ajha1980/BUNKED?style=flat-square&color=65d477" alt="BUNKED stars" />
     </td>
     <td align="center" width="25%">
-      <strong>PROFILE</strong><br/>
-      <img src="https://komarev.com/ghpvc/?username=Ajha1980&style=flat-square&color=65d477&label=PROFILE+VIEWS" alt="Profile views" />
+      <strong>PROFILE VIEWS</strong><br/>
+      <img src="https://komarev.com/ghpvc/?username=Ajha1980&style=flat-square&color=65d477&label=VIEWS" alt="Profile views" />
     </td>
   </tr>
 </table>
+
+## <code>› GITHUB STATS</code>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0&icon_color=65d477" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0" width="49%" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Ajha1980&hide_border=true&background=161b27&ring=65d477&fire=ffb454&currStreakLabel=65d477&sideLabels=e7eaf0&dates=9aa3b2" width="80%" alt="GitHub contribution streak" />
+
+</div>
 
 ## <code>› PROJECTS</code>
 
