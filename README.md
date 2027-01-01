@@ -1,112 +1,143 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/retro-room.gif" width="100%" alt="Ankit Raj retro pixel-art developer desk"/>
+<!-- Animated pixel-art room. The GIF is already stored in this repository. -->
+<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/retro-room.gif" width="100%" alt="Animated pixel-art developer room with a desk, computer, bookshelf and cat" />
 
-# <code>ANKIT RAJ</code> // DEVELOPER PROFILE
+<h1><code>ANKIT RAJ</code></h1>
+<p><code>student</code> · <code>developer</code> · <code>builder</code></p>
 
-### <code>student • developer • builder</code>
+<a href="https://github.com/Ajha1980"><img src="https://img.shields.io/badge/GitHub-Ajha1980-171923?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://bunked-arp21.vercel.app"><img src="https://img.shields.io/badge/OPEN-BUNKED-5b35a8?style=for-the-badge&logo=vercel&logoColor=white" alt="Open BUNKED" /></a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ajha1980-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajha1980)
-[![BUNKED Live](https://img.shields.io/badge/PROJECT-BUNKED-087cff?style=for-the-badge&logo=vercel&logoColor=white)](https://bunked-arp21.vercel.app)
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2600&pause=900&color=65D477&center=true&vCenter=true&width=620&height=42&lines=%3E+Welcome+to+my+little+corner+of+the+internet;%3E+Building+projects+one+commit+at+a+time;%3E+Currently+working+on+BUNKED" alt="Animated terminal introduction" />
 
-![Terminal typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=35D9F5&center=true&vCenter=true&width=650&lines=%3E+Building+useful+projects...;%3E+Learning+new+technologies...;%3E+Shipping+ideas+with+BUNKED...)
+</div>
+
+> The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+
+---
+
+## <code>01 / ABOUT</code>
+
+<table>
+<tr>
+<td width="72%">
+
+### ANKIT RAJ
+
+Student developer building practical projects and learning by shipping. Currently working on **BUNKED**.
+
+- **Focus:** Software development and useful web applications
+- **Currently building:** [BUNKED](https://bunked-arp21.vercel.app)
+- **Interested in:** Web apps, UI and practical tools
+
+</td>
+<td align="center" width="28%">
+<img src="https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0&icon_color=65d477&rank_icon=github" width="100%" alt="Ankit's GitHub statistics" />
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+![Followers](https://img.shields.io/github/followers/Ajha1980?style=flat-square&label=FOLLOWERS&color=65d477)
+![Public repositories](https://img.shields.io/badge/dynamic/json?style=flat-square&label=PUBLIC%20REPOS&color=65d477&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FAjha1980)
+![Profile views](https://komarev.com/ghpvc/?username=Ajha1980&style=flat-square&color=65d477&label=PROFILE+VIEWS)
+
+</div>
+
+## <code>02 / GITHUB TELEMETRY</code>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0&icon_color=65d477" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0" width="41%" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Ajha1980&hide_border=true&background=161b27&ring=65d477&fire=ffb454&currStreakLabel=65d477&sideLabels=e7eaf0&dates=9aa3b2" width="80%" alt="GitHub contribution streak" />
+
+</div>
+
+## <code>03 / PROJECTS</code>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🟪 [BUNKED](https://github.com/Ajha1980/BUNKED)
+
+A student attendance tracker and bunk-budget calculator.
+
+**Stack:** HTML · CSS · JavaScript · Python · Flask · SQLite
+
+[Live demo ↗](https://bunked-arp21.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟦 [rose_of_love](https://github.com/Ajha1980/rose_of_love)
+
+A project in progress.
+
+**Stack:** TypeScript
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⬜ [Ajha1980](https://github.com/Ajha1980)
+
+My GitHub profile and developer README.
+
+**Stack:** Markdown · GitHub
+
+</td>
+<td width="50%" valign="top">
+
+### 🟦 [Expense-Tracker](https://github.com/Ajha1980/Expense-Tracker)
+
+A Python desktop expense tracker built with Tkinter and SQLite.
+
+**Stack:** Python · Tkinter · SQLite
+
+</td>
+</tr>
+</table>
+
+## <code>04 / TECH STACK</code>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,flask,sqlite,git,github,vscode&theme=dark" alt="Technologies and tools" />
+
+</div>
+
+## <code>05 / CONTRIBUTION ACTIVITY</code>
+
+<div align="center">
+
+[![Contribution graph](https://ghchart.rshah.org/65d477/Ajha1980)](https://github.com/Ajha1980)
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajha1980&bg_color=161b27&color=e7eaf0&line=65d477&point=ffb454&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+## <code>06 / CONNECT</code>
+
+<div align="center">
+
+<a href="https://github.com/Ajha1980"><img src="https://img.shields.io/badge/GitHub-Ajha1980-171923?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/ankitraj1980/"><img src="https://img.shields.io/badge/LinkedIn-Ankit_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://bunked-arp21.vercel.app"><img src="https://img.shields.io/badge/BUNKED-Live_Demo-5b35a8?style=for-the-badge&logo=vercel&logoColor=white" alt="BUNKED live demo" /></a>
 
 </div>
 
 ---
 
-## `01 / SYSTEM PROFILE`
-
-```text
-ankit@github:~$ whoami
-
-NAME       : Ankit Raj
-ROLE       : Student • Developer • Builder
-FOCUS      : Software development
-CURRENT    : Building BUNKED
-INTERESTS  : Web apps • UI • Practical tools
-
-ankit@github:~$ _
-```
-
-## `02 / LIVE TERMINAL`
-
 <div align="center">
 
-![Terminal session](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=55E6B0&background=07152200&center=true&vCenter=true&width=720&height=90&lines=ankit%40github%3A~%24+git+status;On+branch+main+%E2%80%94+ready+to+build;ankit%40github%3A~%24+./build-something-useful;Building+ideas+into+working+projects...)
+<code>PIXEL BY PIXEL · COMMIT BY COMMIT</code>
 
-</div>
-
-```bash
-$ git clone https://github.com/Ajha1980/BUNKED.git
-$ cd BUNKED
-$ echo "Skip Smart. Stay Safe."
-```
-
-## `03 / FEATURED PROJECT`
-
-### [BUNKED. — Skip Smart. Stay Safe.](https://github.com/Ajha1980/BUNKED)
-
-A multi-version attendance tracker and bunk-budget calculator that helps students monitor attendance, track classes, and plan their bunk allowance.
-
-<div align="center">
-
-[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-087cff?style=for-the-badge)](https://bunked-arp21.vercel.app)
-[![Source Code](https://img.shields.io/badge/⌘_SOURCE_CODE-142235?style=for-the-badge&logo=github)](https://github.com/Ajha1980/BUNKED)
-
-</div>
-
-| Module | What it does |
-|---|---|
-| Attendance tracking | Monitor attendance across multiple subjects |
-| Bunk budget | Calculate how many classes can be missed while maintaining the required attendance |
-| Attendance history | Keep a record of classes |
-| Forecasts | Explore possible attendance outcomes |
-| Themes & Sound Deck | Personalize the dashboard experience |
-
-**Project evolution**
-
-- `V1` — Standalone HTML calculator
-- `V2` — Flask + SQLite multi-subject dashboard
-- `V3` — Responsive dashboard with history, forecasts, themes, Sound Deck and custom sound packs
-
-## `04 / TECH STACK`
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
-
-## `05 / GITHUB TELEMETRY`
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_border=true&bg_color=071522&title_color=35D9F5&text_color=E6EDF3&icon_color=55E6B0)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=071522&title_color=35D9F5&text_color=E6EDF3)
-
-[![Contribution graph](https://ghchart.rshah.org/35D9F5/Ajha1980)](https://github.com/Ajha1980)
-
-</div>
-
-## `06 / CONNECT`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ajha1980-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajha1980)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankit_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitraj1980/)
-[![BUNKED](https://img.shields.io/badge/BUNKED-Live_Demo-087cff?style=for-the-badge&logo=vercel&logoColor=white)](https://bunked-arp21.vercel.app)
-
-</div>
----
-
-<div align="center">
-
-`END OF README` • `KEEP BUILDING.`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b27,100:26324a&height=90&section=footer" width="100%" alt="" />
 
 </div>
