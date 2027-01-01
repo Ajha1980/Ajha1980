@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/pixel-room.svg" width="100%" alt="Ankit Raj's animated Pixel Studio room" />
+<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/pixel-room.svg" width="100%" alt="Ankit Raj's animated pixel-art developer room" />
 
 <p><em>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</em></p>
 
@@ -8,58 +8,9 @@
 
 </div>
 
-## <code>› ABOUT</code>
+<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/studio-about.svg" width="100%" alt="About Ankit Raj profile card" />
 
-<table>
-  <tr>
-    <td width="78%" valign="middle">
-      <h2>ANKIT RAJ</h2>
-      <p>JavaScript developer. Working on <a href="https://github.com/Ajha1980/rose_of_love"><strong>rose_of_love</strong></a> right now.</p>
-      <p>
-        <img src="https://img.shields.io/github/followers/Ajha1980?style=flat-square&label=FOLLOWERS&color=65d477" alt="GitHub followers" />
-        <img src="https://img.shields.io/badge/OPEN%20REPOSITORIES-9-65d477?style=flat-square" alt="Nine public repositories" />
-        <img src="https://img.shields.io/github/stars/Ajha1980/BUNKED?style=flat-square&label=BUNKED%20STARS&color=65d477" alt="BUNKED stars" />
-      </p>
-    </td>
-    <td width="22%" align="center" valign="middle">
-      <a href="https://github.com/Ajha1980">
-        <img src="https://avatars.githubusercontent.com/u/157199203?v=4" width="112" alt="Ankit Raj GitHub avatar" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <strong>FOLLOWERS</strong><br/>
-      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAjha1980&query=%24.followers&label=FOLLOWERS&color=65d477&style=flat-square" alt="GitHub followers" />
-    </td>
-    <td align="center" width="25%">
-      <strong>REPOSITORIES</strong><br/>
-      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAjha1980&query=%24.public_repos&label=PUBLIC%20REPOS&color=65d477&style=flat-square" alt="Public repositories" />
-    </td>
-    <td align="center" width="25%">
-      <strong>BUNKED STARS</strong><br/>
-      <img src="https://img.shields.io/github/stars/Ajha1980/BUNKED?style=flat-square&color=65d477" alt="BUNKED stars" />
-    </td>
-    <td align="center" width="25%">
-      <strong>PROFILE VIEWS</strong><br/>
-      <img src="https://komarev.com/ghpvc/?username=Ajha1980&style=flat-square&color=65d477&label=VIEWS" alt="Profile views" />
-    </td>
-  </tr>
-</table>
-
-## <code>› GITHUB STATS</code>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0&icon_color=65d477" width="49%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0" width="49%" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=Ajha1980&hide_border=true&background=161b27&ring=65d477&fire=ffb454&currStreakLabel=65d477&sideLabels=e7eaf0&dates=9aa3b2" width="80%" alt="GitHub contribution streak" />
-
-</div>
+<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/pixel-hud.svg" width="100%" alt="GitHub commits, pull requests, stars and best streak" />
 
 ## <code>› PROJECTS</code>
 
@@ -80,8 +31,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Ajha1980/Expense-Tracker">⬜ Expense-Tracker</a></h3>
-      <p>A personal expense tracker project, including a web version and earlier desktop work.</p>
-      <p><strong>Stack:</strong> Python · Tkinter · SQLite · Web</p>
+      <p>A personal expense tracker project with a desktop version.</p>
+      <p><strong>Stack:</strong> Python · Tkinter · SQLite</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Ajha1980/Smart_Hostel_Complaint_Tracker">🟦 Smart Hostel Complaint Tracker</a></h3>
@@ -99,15 +50,7 @@
 
 </div>
 
-## <code>› ACTIVITY</code>
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/65d477/Ajha1980" width="100%" alt="GitHub contribution calendar" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajha1980&bg_color=161b27&color=e7eaf0&line=65d477&point=ffb454&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
-
-</div>
+<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/studio-log.svg" width="100%" alt="GitHub contribution activity heatmap, current streak and yearly contributions" />
 
 ## <code>› CONNECT</code>
 
