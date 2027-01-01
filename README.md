@@ -20,7 +20,7 @@
       <h3><a href="https://github.com/Ajha1980/BUNKED">🟪 BUNKED</a></h3>
       <p>A student attendance tracker with a bunk-budget calculator and a polished attendance calendar.</p>
       <p><strong>Stack:</strong> HTML · CSS · JavaScript · Python</p>
-      <a href="https://bunked-arp21.vercel.app">Live demo ↗</a>
+      <a href="https://bunked-v4-preview.vercel.app">Live demo ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Ajha1980/rose_of_love">🟦 rose_of_love</a></h3>
@@ -58,7 +58,7 @@
 
 <a href="https://github.com/Ajha1980"><img src="https://img.shields.io/badge/GitHub-Ajha1980-171923?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/ankitraj1980/"><img src="https://img.shields.io/badge/LinkedIn-Ankit_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://bunked-arp21.vercel.app"><img src="https://img.shields.io/badge/BUNKED-Live_Demo-5b35a8?style=for-the-badge&logo=vercel&logoColor=white" alt="BUNKED" /></a>
+<a href="https://bunked-v4-preview.vercel.app"><img src="https://img.shields.io/badge/BUNKED-Live_Demo-5b35a8?style=for-the-badge&logo=vercel&logoColor=white" alt="BUNKED" /></a>
 
 </div>
 
