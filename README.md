@@ -1,52 +1,86 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/pixel-room.svg" width="100%" alt="Animated pixel-art developer room: live GitHub commit log, language bookshelf, Delhi weather, moving plant and cat" />
+<img src="https://raw.githubusercontent.com/Ajha1980/Ajha1980/main/assets/pixel-room.svg" width="100%" alt="Ankit Raj's animated Pixel Studio room" />
 
-# <code>ANKIT RAJ</code>
+<p><em>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</em></p>
 
-<code>student</code> · <code>developer</code> · <code>builder</code>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ajha1980-171923?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajha1980)
-[![BUNKED](https://img.shields.io/badge/PROJECT-BUNKED-5b35a8?style=for-the-badge&logo=vercel&logoColor=white)](https://bunked-arp21.vercel.app)
+<a href="https://github.com/Ajha1980">GitHub</a>
 
 </div>
 
-> The monitor scrolls my latest commits; the shelf holds a book for each language I write.
->
-> The room is custom-built and self-hosted in this repository. A scheduled GitHub Action refreshes the commit log, language shelf and Delhi weather daily.
+## <code>› ABOUT</code>
 
-## ABOUT
+<table>
+  <tr>
+    <td width="78%" valign="middle">
+      <h2>ANKIT RAJ</h2>
+      <p>JavaScript developer. Working on <a href="https://github.com/Ajha1980/rose_of_love"><strong>rose_of_love</strong></a> right now.</p>
+      <p>
+        <img src="https://img.shields.io/github/followers/Ajha1980?style=flat-square&label=FOLLOWERS&color=65d477" alt="GitHub followers" />
+        <img src="https://img.shields.io/badge/OPEN%20REPOSITORIES-9-65d477?style=flat-square" alt="Nine public repositories" />
+        <img src="https://img.shields.io/github/stars/Ajha1980/BUNKED?style=flat-square&label=BUNKED%20STARS&color=65d477" alt="BUNKED stars" />
+      </p>
+    </td>
+    <td width="22%" align="center" valign="middle">
+      <a href="https://github.com/Ajha1980">
+        <img src="https://avatars.githubusercontent.com/u/157199203?v=4" width="112" alt="Ankit Raj GitHub avatar" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-### ANKIT RAJ
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <strong>GITHUB STATS</strong><br/>
+      <img src="https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0&icon_color=65d477" width="100%" alt="GitHub statistics" />
+    </td>
+    <td align="center" width="25%">
+      <strong>LANGUAGES</strong><br/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0" width="100%" alt="Most used languages" />
+    </td>
+    <td align="center" width="25%">
+      <strong>STREAK</strong><br/>
+      <img src="https://streak-stats.demolab.com?user=Ajha1980&hide_border=true&background=161b27&ring=65d477&fire=ffb454&currStreakLabel=65d477&sideLabels=e7eaf0&dates=9aa3b2" width="100%" alt="GitHub contribution streak" />
+    </td>
+    <td align="center" width="25%">
+      <strong>PROFILE</strong><br/>
+      <img src="https://komarev.com/ghpvc/?username=Ajha1980&style=flat-square&color=65d477&label=PROFILE+VIEWS" alt="Profile views" />
+    </td>
+  </tr>
+</table>
 
-Student developer building practical projects and learning by shipping. Currently working on [BUNKED](https://bunked-arp21.vercel.app).
+## <code>› PROJECTS</code>
 
-- **Focus:** Software development and useful web applications
-- **Currently building:** BUNKED
-- **Interests:** Web apps, UI and practical tools
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ajha1980/BUNKED">🟪 BUNKED</a></h3>
+      <p>A student attendance tracker with a bunk-budget calculator and a polished attendance calendar.</p>
+      <p><strong>Stack:</strong> HTML · CSS · JavaScript · Python</p>
+      <a href="https://bunked-arp21.vercel.app">Live demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ajha1980/rose_of_love">🟦 rose_of_love</a></h3>
+      <p>A creative web project, currently in development.</p>
+      <p><strong>Stack:</strong> TypeScript · Vite</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ajha1980/Expense-Tracker">⬜ Expense-Tracker</a></h3>
+      <p>A personal expense tracker project, including a web version and earlier desktop work.</p>
+      <p><strong>Stack:</strong> Python · Tkinter · SQLite · Web</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ajha1980/Smart_Hostel_Complaint_Tracker">🟦 Smart Hostel Complaint Tracker</a></h3>
+      <p>A project for managing and tracking hostel complaints.</p>
+      <p><strong>Stack:</strong> See repository</p>
+    </td>
+  </tr>
+</table>
 
-## GITHUB TELEMETRY
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ajha1980&show_icons=true&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0&icon_color=65d477)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajha1980&layout=compact&hide_border=true&bg_color=161b27&title_color=65d477&text_color=e7eaf0)
-
-![GitHub streak](https://streak-stats.demolab.com?user=Ajha1980&hide_border=true&background=161b27&ring=65d477&fire=ffb454&currStreakLabel=65d477&sideLabels=e7eaf0&dates=9aa3b2)
-
-</div>
-
-## PROJECTS
-
-| Project | Description | Stack |
-|---|---|---|
-| [BUNKED](https://github.com/Ajha1980/BUNKED) | Student attendance tracker and bunk-budget calculator | HTML, CSS, JavaScript, Python, Flask, SQLite |
-| [rose_of_love](https://github.com/Ajha1980/rose_of_love) | Project in progress | TypeScript |
-| [Expense-Tracker](https://github.com/Ajha1980/Expense-Tracker) | Python desktop expense tracker | Python, Tkinter, SQLite |
-| [Smart Hostel Complaint Tracker](https://github.com/Ajha1980/Smart_Hostel_Complaint_Tracker) | Hostel complaint tracking project | See repository |
-
-## TECH STACK
+## <code>› TECH STACK</code>
 
 <div align="center">
 
@@ -54,27 +88,28 @@ Student developer building practical projects and learning by shipping. Currentl
 
 </div>
 
-## CONTRIBUTION ACTIVITY
+## <code>› ACTIVITY</code>
 
 <div align="center">
 
-[![Contribution graph](https://ghchart.rshah.org/65d477/Ajha1980)](https://github.com/Ajha1980)
+<img src="https://ghchart.rshah.org/65d477/Ajha1980" width="100%" alt="GitHub contribution calendar" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajha1980&bg_color=161b27&color=e7eaf0&line=65d477&point=ffb454&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
 
 </div>
 
-## CONNECT
+## <code>› CONNECT</code>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ajha1980-171923?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajha1980)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankit_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitraj1980/)
+<a href="https://github.com/Ajha1980"><img src="https://img.shields.io/badge/GitHub-Ajha1980-171923?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/ankitraj1980/"><img src="https://img.shields.io/badge/LinkedIn-Ankit_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://bunked-arp21.vercel.app"><img src="https://img.shields.io/badge/BUNKED-Live_Demo-5b35a8?style=for-the-badge&logo=vercel&logoColor=white" alt="BUNKED" /></a>
 
 </div>
 
 ---
 
 <div align="center">
-
-<code>PIXEL BY PIXEL · COMMIT BY COMMIT</code>
-
+  <code>PIXEL BY PIXEL · COMMIT BY COMMIT</code>
 </div>
